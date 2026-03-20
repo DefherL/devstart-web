@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — DevStart</title>
+  <meta name="description" content="Política de Privacidade e Cookies da DevStart, em conformidade com a LGPD.">
+  <meta name="robots" content="noindex">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .privacidade { padding-block: 140px 80px; }
+    .privacidade__cabecalho { margin-bottom: 60px; }
+    .privacidade__titulo {
+      font-family: var(--fonte-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .privacidade__data {
+      font-size: 0.85rem;
+      color: var(--cor-texto-sutil);
+    }
+    .privacidade__conteudo {
+      max-width: 720px;
+    }
+    .privacidade__secao {
+      margin-bottom: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--cor-borda);
+    }
+    .privacidade__secao:last-child {
+      border-bottom: none;
+    }
+    .privacidade__secao-titulo {
+      font-family: var(--fonte-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--cor-texto);
+      margin-bottom: 16px;
+    }
+    .privacidade__texto {
+      font-size: 0.95rem;
+      color: var(--cor-texto-suave);
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+    .privacidade__lista {
+      list-style: disc;
+      padding-left: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .privacidade__lista li {
+      font-size: 0.95rem;
+      color: var(--cor-texto-suave);
+      line-height: 1.7;
+    }
+    .privacidade__voltar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--cor-acento);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 48px;
+      transition: gap var(--transicao);
+    }
+    .privacidade__voltar:hover { gap: 12px; }
+  </style>
+</head>
+<body>
+
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="DevStart - Início">
+        <span class="navbar__logo-icone">⬡</span>
+        <span class="navbar__logo-texto">Dev<span class="navbar__logo-destaque">Start</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="privacidade">
+    <div class="container">
+      <a href="index.html" class="privacidade__voltar" aria-label="Voltar para a página inicial">
+        ← Voltar ao site
+      </a>
+
+      <div class="privacidade__cabecalho">
+        <h1 class="privacidade__titulo">Política de Privacidade</h1>
+        <p class="privacidade__data">Última atualização: <span id="data-atualizacao"></span></p>
+      </div>
+
+      <div class="privacidade__conteudo">
+
+        <div class="privacidade__secao">
+          <h2 class="privacidade__secao-titulo">1. Dados Coletados</h2>
+          <p class="privacidade__texto">A DevStart coleta os seguintes dados pessoais quando você utiliza nosso site ou formulários de contato:</p>
+          <ul class="privacidade__lista">
+            <li>Nome completo</li>
+            <li>Endereço de e-mail</li>
+            <li>Número de telefone / WhatsApp</li>
+            <li>Informações sobre o projeto ou serviço de interesse</li>
+            <li>Dados de navegação (cookies — vide seção 6)</li>
+          </ul>
+        </div>
+
+        <div class="privacidade__secao">
+          <h2 class="privacidade__secao-titulo">2. Finalidade do Uso</h2>
+          <p class="privacidade__texto">Os dados coletados são utilizados exclusivamente para:</p>
+          <ul class="privacidade__lista">
+            <li>Responder às solicitações de orçamento e contato</li>
+            <li>Enviar comunicações sobre nossos serviços (mediante consentimento)</li>
+            <li>Melhorar a experiência de navegação no site</li>
+            <li>Cumprir obrigações legais</li>
+          </ul>
+        </div>
+
+        <div class="privacidade__secao" id="termos">
+          <h2 class="privacidade__secao-titulo">3. Base Legal (Art. 7º da LGPD)</h2>
+          <p class="privacidade__texto">O tratamento dos seus dados pessoais pela DevStart é realizado com base nas seguintes hipóteses legais previstas na Lei Geral de Proteção de Dados (Lei nº 13.709/2018):</p>
+          <ul class="privacidade__lista">
+            <li><strong>Consentimento:</strong> para envio de comunicações e cookies não essenciais</li>
+            <li><strong>Execução de contrato:</strong> para prestação dos serviços contratados</li>
+            <li><strong>Legítimo interesse:</strong> para melhoria dos serviços e segurança</li>
+          </ul>
+        </div>
+
+        <div class="privacidade__secao">
+          <h2 class="privacidade__secao-titulo">4. Retenção e Descarte</h2>
+          <p class="privacidade__texto">Seus dados são mantidos pelo período necessário para cumprir as finalidades descritas nesta política, ou conforme exigido por lei. Após esse período, os dados são eliminados de forma segura.</p>
+          <p class="privacidade__texto">Em caso de contrato de serviços, os dados são retidos por até 5 anos após o encerramento do contrato, conforme exigências fiscais e legais.</p>
+        </div>
+
+        <div class="privacidade__secao">
+          <h2 class="privacidade__secao-titulo">5. Direitos do Titular</h2>
+          <p class="privacidade__texto">Nos termos da LGPD, você tem direito a:</p>
+          <ul class="privacidade__lista">
+            <li>Confirmar a existência de tratamento dos seus dados</li>
+            <li>Acessar os seus dados pessoais</li>
+            <li>Corrigir dados incompletos, inexatos ou desatualizados</li>
+            <li>Solicitar a anonimização, bloqueio ou eliminação dos dados</li>
+            <li>Portabilidade dos dados a outro fornecedor</li>
+            <li>Revogar o consentimento a qualquer momento</li>
+          </ul>
+          <p class="privacidade__texto" style="margin-top: 16px;">Para exercer seus direitos, entre em contato pelo e-mail: <a href="mailto:privacidade@devstart.com.br" style="color: var(--cor-acento);">privacidade@devstart.com.br</a></p>
+        </div>
+
+        <div class="privacidade__secao" id="cookies">
+          <h2 class="privacidade__secao-titulo">6. Cookies</h2>
+          <p class="privacidade__texto">Utilizamos cookies para melhorar sua experiência de navegação. Os tipos de cookies utilizados são:</p>
+          <ul class="privacidade__lista">
+            <li><strong>Cookies essenciais:</strong> necessários para o funcionamento básico do site</li>
+            <li><strong>Cookies analíticos:</strong> permitem analisar o tráfego e comportamento dos usuários (Google Analytics)</li>
+            <li><strong>Cookies de preferências:</strong> armazenam suas preferências de navegação</li>
+          </ul>
+          <p class="privacidade__texto" style="margin-top: 12px;">Você pode gerenciar suas preferências de cookies a qualquer momento através das configurações do seu navegador.</p>
+        </div>
+
+        <div class="privacidade__secao">
+          <h2 class="privacidade__secao-titulo">7. Segurança</h2>
+          <p class="privacidade__texto">Adotamos medidas técnicas e organizacionais adequadas para proteger seus dados pessoais contra acesso não autorizado, perda, destruição ou divulgação indevida, incluindo:</p>
+          <ul class="privacidade__lista">
+            <li>Transmissão de dados via HTTPS (SSL/TLS)</li>
+            <li>Acesso restrito aos dados pessoais</li>
+            <li>Monitoramento contínuo de segurança</li>
+          </ul>
+        </div>
+
+        <div class="privacidade__secao">
+          <h2 class="privacidade__secao-titulo">8. Contato do DPO</h2>
+          <p class="privacidade__texto">Para questões relacionadas à privacidade e proteção de dados, entre em contato com nosso Encarregado de Proteção de Dados (DPO):</p>
+          <ul class="privacidade__lista">
+            <li><strong>E-mail:</strong> <a href="mailto:privacidade@devstart.com.br" style="color: var(--cor-acento);">privacidade@devstart.com.br</a></li>
+            <li><strong>Empresa:</strong> DevStart — Desenvolvimento Web e Sistemas</li>
+            <li><strong>Localização:</strong> Fortaleza, Ceará — Brasil</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__rodape">
+      <div class="container footer__rodape-inner">
+        <p class="footer__copyright">© <span id="ano-atual"></span> DevStart. Todos os direitos reservados.</p>
+        <a href="index.html" class="footer__link">Voltar ao site</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+    document.getElementById('data-atualizacao').textContent =
+      new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('rolando', window.scrollY > 20);
+    }, { passive: true });
+  </script>
+</body>
+</html>
